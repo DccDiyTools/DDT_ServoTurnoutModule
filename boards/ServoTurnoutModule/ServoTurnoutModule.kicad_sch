@@ -989,6 +989,228 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Mechanical:MountingHole"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "H"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "MountingHole"
+				(at 0 3.175 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Mounting Hole without connection"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "mounting hole"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "MountingHole*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "MountingHole_0_1"
+				(circle
+					(center 0 0)
+					(radius 1.27)
+					(stroke
+						(width 1.27)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Connector:TestPoint"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.762)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "TP"
+				(at 0 6.858 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TestPoint"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "test point"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "test point tp"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Pin* Test*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TestPoint_0_1"
+				(circle
+					(center 0 3.302)
+					(radius 0.762)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "TestPoint_1_1"
+				(pin passive line
+					(at 0 0 90)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "power:PWR_FLAG"
 			(power global)
 			(pin_numbers
@@ -1886,9 +2108,9 @@
 		)
 		(uuid "3ea37441-16cf-59e3-b113-4d3b8b702be4")
 	)
-	(text "Power flags"
+	(text "Mounting holes and GND test point"
 		(exclude_from_sim no)
-		(at 20.32 165.1 0)
+		(at 116.84 116.84 0)
 		(effects
 			(font
 				(size 2 2)
@@ -1900,8 +2122,8 @@
 	)
 	(wire
 		(pts
-			(xy 30.48 177.8)
-			(xy 30.48 180.34)
+			(xy 121.92 142.24)
+			(xy 121.92 144.78)
 		)
 		(stroke
 			(width 0)
@@ -1909,20 +2131,22 @@
 		)
 		(uuid "c5eaa33b-907e-56ed-996a-993e2349d869")
 	)
-	(label "VSERVO"
-		(at 30.48 180.34 0)
+	(text "Power flags"
+		(exclude_from_sim no)
+		(at 20.32 165.1 0)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 2 2)
+				(bold yes)
 			)
-			(justify left bottom)
+			(justify left)
 		)
 		(uuid "6c800ca1-f74e-5b6a-a0b5-814ab982e2d2")
 	)
 	(wire
 		(pts
-			(xy 50.8 177.8)
-			(xy 50.8 180.34)
+			(xy 30.48 177.8)
+			(xy 30.48 180.34)
 		)
 		(stroke
 			(width 0)
@@ -1930,8 +2154,8 @@
 		)
 		(uuid "9652d46c-8870-539a-b52a-ac29b8dfab82")
 	)
-	(label "VRELAY"
-		(at 50.8 180.34 0)
+	(label "VSERVO"
+		(at 30.48 180.34 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1942,8 +2166,8 @@
 	)
 	(wire
 		(pts
-			(xy 71.12 177.8)
-			(xy 71.12 180.34)
+			(xy 50.8 177.8)
+			(xy 50.8 180.34)
 		)
 		(stroke
 			(width 0)
@@ -1951,8 +2175,8 @@
 		)
 		(uuid "92182254-eb53-5a77-9313-2dade1720205")
 	)
-	(label "VLED"
-		(at 71.12 180.34 0)
+	(label "VRELAY"
+		(at 50.8 180.34 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1963,8 +2187,8 @@
 	)
 	(wire
 		(pts
-			(xy 91.44 177.8)
-			(xy 91.44 180.34)
+			(xy 71.12 177.8)
+			(xy 71.12 180.34)
 		)
 		(stroke
 			(width 0)
@@ -1972,8 +2196,8 @@
 		)
 		(uuid "f9757398-6a44-5bf3-b17f-3124e36fe347")
 	)
-	(label "VLOGIC"
-		(at 91.44 180.34 0)
+	(label "VLED"
+		(at 71.12 180.34 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1984,6 +2208,27 @@
 	)
 	(wire
 		(pts
+			(xy 91.44 177.8)
+			(xy 91.44 180.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "244ac07d-e555-589e-b894-874a5bd36f4e")
+	)
+	(label "VLOGIC"
+		(at 91.44 180.34 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "14c17620-2e55-5a61-bd04-943e622e451e")
+	)
+	(wire
+		(pts
 			(xy 111.76 177.8)
 			(xy 111.76 180.34)
 		)
@@ -1991,7 +2236,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "244ac07d-e555-589e-b894-874a5bd36f4e")
+		(uuid "49101b7c-9d35-5b4c-9924-96598017696b")
 	)
 	(wire
 		(pts
@@ -2002,31 +2247,10 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "14c17620-2e55-5a61-bd04-943e622e451e")
+		(uuid "00b0f525-f89f-5d0f-9e6e-ac8f8f0fe47b")
 	)
 	(label "VSERVO"
 		(at 109.22 38.1 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "49101b7c-9d35-5b4c-9924-96598017696b")
-	)
-	(wire
-		(pts
-			(xy 116.84 43.18)
-			(xy 109.22 43.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "00b0f525-f89f-5d0f-9e6e-ac8f8f0fe47b")
-	)
-	(label "VRELAY"
-		(at 109.22 43.18 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2037,8 +2261,8 @@
 	)
 	(wire
 		(pts
-			(xy 116.84 48.26)
-			(xy 109.22 48.26)
+			(xy 116.84 43.18)
+			(xy 109.22 43.18)
 		)
 		(stroke
 			(width 0)
@@ -2046,8 +2270,8 @@
 		)
 		(uuid "1766a553-1d55-5735-bb18-a56ddc2a2561")
 	)
-	(label "VLED"
-		(at 109.22 48.26 180)
+	(label "VRELAY"
+		(at 109.22 43.18 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2058,8 +2282,8 @@
 	)
 	(wire
 		(pts
-			(xy 116.84 53.34)
-			(xy 109.22 53.34)
+			(xy 116.84 48.26)
+			(xy 109.22 48.26)
 		)
 		(stroke
 			(width 0)
@@ -2067,8 +2291,8 @@
 		)
 		(uuid "c088172f-cde6-5753-a60d-239f4ba099dd")
 	)
-	(label "VLOGIC"
-		(at 109.22 53.34 180)
+	(label "VLED"
+		(at 109.22 48.26 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2079,8 +2303,8 @@
 	)
 	(wire
 		(pts
-			(xy 116.84 63.5)
-			(xy 109.22 63.5)
+			(xy 116.84 53.34)
+			(xy 109.22 53.34)
 		)
 		(stroke
 			(width 0)
@@ -2088,8 +2312,8 @@
 		)
 		(uuid "e167dd7d-7250-5333-aff8-40b91f3e9d64")
 	)
-	(label "SERVO_EN"
-		(at 109.22 63.5 180)
+	(label "VLOGIC"
+		(at 109.22 53.34 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2100,8 +2324,8 @@
 	)
 	(wire
 		(pts
-			(xy 116.84 68.58)
-			(xy 109.22 68.58)
+			(xy 116.84 63.5)
+			(xy 109.22 63.5)
 		)
 		(stroke
 			(width 0)
@@ -2109,8 +2333,8 @@
 		)
 		(uuid "6b58fd1b-feb1-5d67-b25f-98ffaec02fbf")
 	)
-	(label "SERVO_PWM"
-		(at 109.22 68.58 180)
+	(label "SERVO_EN"
+		(at 109.22 63.5 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2121,8 +2345,8 @@
 	)
 	(wire
 		(pts
-			(xy 116.84 73.66)
-			(xy 109.22 73.66)
+			(xy 116.84 68.58)
+			(xy 109.22 68.58)
 		)
 		(stroke
 			(width 0)
@@ -2130,8 +2354,8 @@
 		)
 		(uuid "558f3434-0db6-5ee5-bd4f-e9896a86503c")
 	)
-	(label "CLOSED"
-		(at 109.22 73.66 180)
+	(label "SERVO_PWM"
+		(at 109.22 68.58 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2142,8 +2366,8 @@
 	)
 	(wire
 		(pts
-			(xy 116.84 78.74)
-			(xy 109.22 78.74)
+			(xy 116.84 73.66)
+			(xy 109.22 73.66)
 		)
 		(stroke
 			(width 0)
@@ -2151,8 +2375,8 @@
 		)
 		(uuid "4a18643e-8916-5e6d-825c-3586ab00d6ff")
 	)
-	(label "THROWN"
-		(at 109.22 78.74 180)
+	(label "CLOSED"
+		(at 109.22 73.66 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2163,8 +2387,8 @@
 	)
 	(wire
 		(pts
-			(xy 116.84 83.82)
-			(xy 109.22 83.82)
+			(xy 116.84 78.74)
+			(xy 109.22 78.74)
 		)
 		(stroke
 			(width 0)
@@ -2172,8 +2396,8 @@
 		)
 		(uuid "7076484a-0d12-5701-b0cd-cc376d9383b0")
 	)
-	(label "RELAY"
-		(at 109.22 83.82 180)
+	(label "THROWN"
+		(at 109.22 78.74 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2184,8 +2408,8 @@
 	)
 	(wire
 		(pts
-			(xy 116.84 88.9)
-			(xy 109.22 88.9)
+			(xy 116.84 83.82)
+			(xy 109.22 83.82)
 		)
 		(stroke
 			(width 0)
@@ -2193,8 +2417,8 @@
 		)
 		(uuid "426d8547-b7b8-559c-a360-5104dea91f92")
 	)
-	(label "STATUS"
-		(at 109.22 88.9 180)
+	(label "RELAY"
+		(at 109.22 83.82 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2205,8 +2429,8 @@
 	)
 	(wire
 		(pts
-			(xy 180.34 38.1)
-			(xy 187.96 38.1)
+			(xy 116.84 88.9)
+			(xy 109.22 88.9)
 		)
 		(stroke
 			(width 0)
@@ -2214,20 +2438,20 @@
 		)
 		(uuid "766f37a0-732e-50c6-ab7d-ae2ed703b860")
 	)
-	(label "SERVO_VCC"
-		(at 187.96 38.1 0)
+	(label "STATUS"
+		(at 109.22 88.9 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "328846c7-1700-5271-8347-2b6bf41e493b")
 	)
 	(wire
 		(pts
-			(xy 180.34 43.18)
-			(xy 187.96 43.18)
+			(xy 180.34 38.1)
+			(xy 187.96 38.1)
 		)
 		(stroke
 			(width 0)
@@ -2235,8 +2459,8 @@
 		)
 		(uuid "ff74427f-de1e-503b-83d6-0be9b11aa69b")
 	)
-	(label "SERVO_SIG"
-		(at 187.96 43.18 0)
+	(label "SERVO_VCC"
+		(at 187.96 38.1 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2247,8 +2471,8 @@
 	)
 	(wire
 		(pts
-			(xy 180.34 53.34)
-			(xy 187.96 53.34)
+			(xy 180.34 43.18)
+			(xy 187.96 43.18)
 		)
 		(stroke
 			(width 0)
@@ -2256,8 +2480,8 @@
 		)
 		(uuid "c45c6696-4dc2-55b4-b162-037ba87ec95e")
 	)
-	(label "CLOSED_LED_A"
-		(at 187.96 53.34 0)
+	(label "SERVO_SIG"
+		(at 187.96 43.18 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2268,8 +2492,8 @@
 	)
 	(wire
 		(pts
-			(xy 180.34 58.42)
-			(xy 187.96 58.42)
+			(xy 180.34 53.34)
+			(xy 187.96 53.34)
 		)
 		(stroke
 			(width 0)
@@ -2277,8 +2501,8 @@
 		)
 		(uuid "eb667670-cdc3-50a7-af21-a88b56be0c9e")
 	)
-	(label "CLOSED_LED_K"
-		(at 187.96 58.42 0)
+	(label "CLOSED_LED_A"
+		(at 187.96 53.34 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2289,8 +2513,8 @@
 	)
 	(wire
 		(pts
-			(xy 180.34 63.5)
-			(xy 187.96 63.5)
+			(xy 180.34 58.42)
+			(xy 187.96 58.42)
 		)
 		(stroke
 			(width 0)
@@ -2298,8 +2522,8 @@
 		)
 		(uuid "b2711c37-78d4-57ed-bcce-549cf6cf9e9d")
 	)
-	(label "THROWN_LED_A"
-		(at 187.96 63.5 0)
+	(label "CLOSED_LED_K"
+		(at 187.96 58.42 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2310,8 +2534,8 @@
 	)
 	(wire
 		(pts
-			(xy 180.34 68.58)
-			(xy 187.96 68.58)
+			(xy 180.34 63.5)
+			(xy 187.96 63.5)
 		)
 		(stroke
 			(width 0)
@@ -2319,8 +2543,8 @@
 		)
 		(uuid "fd59b372-68a5-58ae-bb75-6d18635428de")
 	)
-	(label "THROWN_LED_K"
-		(at 187.96 68.58 0)
+	(label "THROWN_LED_A"
+		(at 187.96 63.5 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2331,8 +2555,8 @@
 	)
 	(wire
 		(pts
-			(xy 180.34 73.66)
-			(xy 187.96 73.66)
+			(xy 180.34 68.58)
+			(xy 187.96 68.58)
 		)
 		(stroke
 			(width 0)
@@ -2340,8 +2564,8 @@
 		)
 		(uuid "a7360b15-4118-56ad-a2b9-c1ded72338a8")
 	)
-	(label "RELAY_COIL"
-		(at 187.96 73.66 0)
+	(label "THROWN_LED_K"
+		(at 187.96 68.58 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2352,6 +2576,27 @@
 	)
 	(wire
 		(pts
+			(xy 180.34 73.66)
+			(xy 187.96 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "60b76ef9-c74b-57af-a134-f1fa1d4b07e5")
+	)
+	(label "RELAY_COIL"
+		(at 187.96 73.66 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f21ca48c-928b-5d19-b19c-12ba3a0bf882")
+	)
+	(wire
+		(pts
 			(xy 180.34 78.74)
 			(xy 187.96 78.74)
 		)
@@ -2359,7 +2604,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "60b76ef9-c74b-57af-a134-f1fa1d4b07e5")
+		(uuid "21476edc-277d-5647-b7d7-c5cae6829f82")
 	)
 	(label "STATE"
 		(at 187.96 78.74 0)
@@ -2369,7 +2614,7 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "f21ca48c-928b-5d19-b19c-12ba3a0bf882")
+		(uuid "294b32e5-f65f-57df-ac82-4cf14dd82ffc")
 	)
 	(text "All supplies and the controller share GND.\nJ1-J4: 3.5 mm screw terminals, pin 1 = supply, pin 2 = GND.\nJ11-J14: not fitted. Solder a wire between two of them to share a supply;\ncheck the supply voltage limits in the README first.\nJ6 follows the usual servo order: signal, VCC, GND."
 		(exclude_from_sim no)
@@ -2380,7 +2625,7 @@
 			)
 			(justify left)
 		)
-		(uuid "21476edc-277d-5647-b7d7-c5cae6829f82")
+		(uuid "fde5096f-bff3-5764-a81d-d9eb60b3ae30")
 	)
 	(sheet
 		(at 116.84 33.02)
@@ -4456,6 +4701,488 @@
 		)
 	)
 	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 121.92 129.54 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "72b16097-74c4-5070-a594-3c2cb60bfe9f")
+		(property "Reference" "H1"
+			(at 127 128.27 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "M2.5"
+			(at 127 130.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_2.7mm_M2.5"
+			(at 121.92 129.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 121.92 129.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 121.92 129.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "mounting hole"
+			(at 121.92 129.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "MountingHole*"
+			(at 121.92 129.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "ServoTurnoutModule"
+				(path "/846d37e0-53ce-44a0-89d4-258f5d0365a3"
+					(reference "H1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 139.7 129.54 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "9d4ecbbe-69b3-5402-8619-04f5ca28a4b4")
+		(property "Reference" "H2"
+			(at 144.78 128.27 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "M2.5"
+			(at 144.78 130.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_2.7mm_M2.5"
+			(at 139.7 129.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 139.7 129.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 139.7 129.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "mounting hole"
+			(at 139.7 129.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "MountingHole*"
+			(at 139.7 129.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "ServoTurnoutModule"
+				(path "/846d37e0-53ce-44a0-89d4-258f5d0365a3"
+					(reference "H2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 157.48 129.54 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "d0a22501-f091-5270-9b2d-e56e2a7698da")
+		(property "Reference" "H3"
+			(at 162.56 128.27 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "M2.5"
+			(at 162.56 130.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_2.7mm_M2.5"
+			(at 157.48 129.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 157.48 129.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 157.48 129.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "mounting hole"
+			(at 157.48 129.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "MountingHole*"
+			(at 157.48 129.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "ServoTurnoutModule"
+				(path "/846d37e0-53ce-44a0-89d4-258f5d0365a3"
+					(reference "H3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 175.26 129.54 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "8b5c777c-d93b-5f0c-9583-5843d77bf8f7")
+		(property "Reference" "H4"
+			(at 180.34 128.27 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "M2.5"
+			(at 180.34 130.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_2.7mm_M2.5"
+			(at 175.26 129.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 175.26 129.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 175.26 129.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "mounting hole"
+			(at 175.26 129.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "MountingHole*"
+			(at 175.26 129.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "ServoTurnoutModule"
+				(path "/846d37e0-53ce-44a0-89d4-258f5d0365a3"
+					(reference "H4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 121.92 142.24 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "6d06e4c3-aab6-56c5-b3b8-1d3ec1e28b61")
+		(property "Reference" "TP1"
+			(at 127 140.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "GND"
+			(at 127 143.51 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm"
+			(at 121.92 142.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 121.92 142.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "test point"
+			(at 121.92 142.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "test point tp"
+			(at 121.92 142.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "Pin* Test*"
+			(at 121.92 142.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "06b876af-060d-5d35-897f-15e32374e529")
+		)
+		(instances
+			(project "ServoTurnoutModule"
+				(path "/846d37e0-53ce-44a0-89d4-258f5d0365a3"
+					(reference "TP1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 121.92 144.78 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "0f1d4b5d-6fe9-5930-99ef-329ff4f541ce")
+		(property "Reference" "#PWR008"
+			(at 121.92 151.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 121.92 148.59 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 121.92 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 121.92 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 121.92 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "global power"
+			(at 121.92 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "75b00f3c-95ed-5105-806c-3e39d971eafc")
+		)
+		(instances
+			(project "ServoTurnoutModule"
+				(path "/846d37e0-53ce-44a0-89d4-258f5d0365a3"
+					(reference "#PWR008")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:PWR_FLAG")
 		(at 30.48 177.8 0)
 		(unit 1)
@@ -4833,8 +5560,8 @@
 		(in_bom no)
 		(on_board no)
 		(dnp no)
-		(uuid "0f1d4b5d-6fe9-5930-99ef-329ff4f541ce")
-		(property "Reference" "#PWR008"
+		(uuid "2d7c1509-3c8f-592e-ba2e-b78be614b6b5")
+		(property "Reference" "#PWR009"
 			(at 111.76 186.69 0)
 			(effects
 				(font
@@ -4888,12 +5615,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "75b00f3c-95ed-5105-806c-3e39d971eafc")
+			(uuid "03e9a69f-ad21-5d2f-a617-05c3275118c3")
 		)
 		(instances
 			(project "ServoTurnoutModule"
 				(path "/846d37e0-53ce-44a0-89d4-258f5d0365a3"
-					(reference "#PWR008")
+					(reference "#PWR009")
 					(unit 1)
 				)
 			)
