@@ -105,6 +105,12 @@ Common combinations:
 > above 8.4 V. Use only one screw terminal per linked group, so that two
 > supplies are never connected together.
 
+> [!IMPORTANT]
+> If the servo rail is part of a linked group, solder the screw terminal at
+> **J1 (`VSERVO`)** and leave the terminals of the other linked rails unfitted.
+> Only the servo rail has tracks sized for the servo current. The relay, LED,
+> and logic tracks are narrower.
+
 ### Control inputs
 
 | Input | Signal | Function |

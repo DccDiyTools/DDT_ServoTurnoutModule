@@ -2616,7 +2616,7 @@
 		)
 		(uuid "294b32e5-f65f-57df-ac82-4cf14dd82ffc")
 	)
-	(text "All supplies and the controller share GND.\nJ1-J4: 3.5 mm screw terminals, pin 1 = supply, pin 2 = GND.\nJ11-J14: not fitted. Solder a wire between two of them to share a supply;\ncheck the supply voltage limits in the README first.\nJ6 follows the usual servo order: signal, VCC, GND."
+	(text "All supplies and the controller share GND.\nJ1-J4: 3.5 mm screw terminals, pin 1 = supply, pin 2 = GND.\nJ11-J14: not fitted. Solder a wire between two of them to share a supply;\ncheck the supply voltage limits in the README first.\nIf VSERVO is shared, solder the screw terminal at J1 (VSERVO) and leave\nthe terminals of the other linked rails unfitted.\nJ6 follows the usual servo order: signal, VCC, GND."
 		(exclude_from_sim no)
 		(at 116.84 160.02 0)
 		(effects
