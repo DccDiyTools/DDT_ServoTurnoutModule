@@ -253,7 +253,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": ""
+      "sch_revision": "0.1.0"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -784,13 +784,22 @@
       {
         "filename": "ServoTurnoutModule.kicad_sch",
         "name": "ServoTurnoutModule",
-        "uuid": "00000000-0000-0000-0000-000000000000"
+        "uuid": "846d37e0-53ce-44a0-89d4-258f5d0365a3"
       }
     ],
     "used_designators": "",
     "variants": []
   },
-  "sheets": [],
+  "sheets": [
+    [
+      "846d37e0-53ce-44a0-89d4-258f5d0365a3",
+      "ServoTurnoutModule"
+    ],
+    [
+      "5f6059b0-fbc6-55a6-bce9-43a9b1945763",
+      "Logic"
+    ]
+  ],
   "text_variables": {},
   "tuning_profiles": {
     "meta": {
